@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #262627;
+  color: #05fa42;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+  animation: fade 12s infinite;
+
+}
+
+@keyframes fade {
+  0% {
+    background-image: url(https://static.vecteezy.com/system/resources/previews/022/059/172/non_2x/programming-code-abstract-technology-background-of-software-developer-and-computer-script-generative-ai-photo.jpg);
+  }
+  25% {
+    background-image:url(https://getwallpapers.com/wallpaper/full/f/0/5/40618.jpg) ;
+  }
+  55% {
+    background-image: url(https://i.pinimg.com/originals/57/46/8d/57468d8387042651790a73ade6a0d224.png);
+  }
+  75% {
+    background-image: url(https://img.freepik.com/free-photo/programming-background-collage_23-2149901789.jpg);
+  }
+  100% {
+    background-image: url(https://wallpapers.com/images/hd/2440x1440-programming-background-2440-x-1440-3eq759scmc3hn5ar.jpg);
+  }
+}
+
+
+.hero-content {
+  text-align: center;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  animation: FadeIn 2s ease-in-out;
+  text-transform: uppercase;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+@keyframes FadeIn {
+    from {
+        opacity: 0;
+        transform: translateZ(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateZ(0);
+    }
+}
+
+.hero h2 {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: #7f9cff;
+}
+
+.subtitle {
+  margin-top: 15px;
+  color: #fff;
+  animation: typing 5s steps(70, end) forwards, blink 0.75s step-end infinite;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+@keyframes typing {
+    from {
+        width: 0ch;
+    }
+    to {
+        width: 70ch;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+.section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  padding: 20px;
+  background: rgb(70, 61, 61);
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+}
+
+
+h2 {
+  color: white;
+}
+
+a{
+  color: white;
+}
